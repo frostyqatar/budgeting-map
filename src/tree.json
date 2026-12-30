@@ -1,0 +1,3405 @@
+[
+ {
+  "id": 0,
+  "name": "Budgeting",
+  "depth": 0,
+  "parent": null,
+  "children": [
+   1,
+   69,
+   120,
+   207,
+   283,
+   351
+  ]
+ },
+ {
+  "id": 1,
+  "name": "Budgeting Foundations",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   2,
+   15,
+   24,
+   34,
+   47,
+   58
+  ]
+ },
+ {
+  "id": 2,
+  "name": "What Budgeting Is",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Budgeting basics",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 4,
+  "name": "Budget",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 5,
+  "name": "Personal budget",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 6,
+  "name": "Household budget",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 7,
+  "name": "Spending plan",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 8,
+  "name": "Cash flow",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 9,
+  "name": "Income",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 10,
+  "name": "Expense",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 11,
+  "name": "Surplus",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 12,
+  "name": "Deficit",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 13,
+  "name": "Balanced budget",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 14,
+  "name": "Budget period",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 15,
+  "name": "Why Budget",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Spending awareness",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 17,
+  "name": "Financial control",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 18,
+  "name": "Goal funding",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 19,
+  "name": "Debt avoidance",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 20,
+  "name": "Emergency preparedness",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 21,
+  "name": "Retirement planning",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 22,
+  "name": "Lifestyle inflation",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 23,
+  "name": "Financial stress",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 24,
+  "name": "Budget Types",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Personal budgeting",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 26,
+  "name": "Household budgeting",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 27,
+  "name": "Business budgeting",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 28,
+  "name": "Public budgeting",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 29,
+  "name": "Nonprofit budgeting",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 30,
+  "name": "Event budgeting",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 31,
+  "name": "Static budget",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 32,
+  "name": "Flexible budget",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 33,
+  "name": "Rolling budget",
+  "depth": 3,
+  "parent": 24,
+  "children": []
+ },
+ {
+  "id": 34,
+  "name": "Budget Components",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Budget category",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 36,
+  "name": "Budget line",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 37,
+  "name": "Planned spending",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 38,
+  "name": "Actual spending",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 39,
+  "name": "Budget forecast",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 40,
+  "name": "Budget assumption",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 41,
+  "name": "Budget ceiling",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 42,
+  "name": "Budget allocation",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 43,
+  "name": "Budget priority",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 44,
+  "name": "Budget constraint",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 45,
+  "name": "Budget cushion",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 46,
+  "name": "Budget rollover",
+  "depth": 3,
+  "parent": 34,
+  "children": []
+ },
+ {
+  "id": 47,
+  "name": "Budgeting Principles",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Needs vs wants",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 49,
+  "name": "Spending prioritization",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 50,
+  "name": "Living below your means",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 51,
+  "name": "Financial automation",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 52,
+  "name": "Review cadence",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 53,
+  "name": "Realistic budgeting",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 54,
+  "name": "Budget flexibility",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 55,
+  "name": "Trade-offs",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 56,
+  "name": "Opportunity cost",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 57,
+  "name": "Delayed gratification",
+  "depth": 3,
+  "parent": 47,
+  "children": []
+ },
+ {
+  "id": 58,
+  "name": "Money Basics for Budgeting",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Gross income",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 60,
+  "name": "Net income",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 61,
+  "name": "Take-home pay",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 62,
+  "name": "Payroll withholding",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 63,
+  "name": "Payroll deduction",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 64,
+  "name": "Direct deposit",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 65,
+  "name": "Discretionary income",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 66,
+  "name": "Inflation",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 67,
+  "name": "Compound interest",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 68,
+  "name": "Purchasing power",
+  "depth": 3,
+  "parent": 58,
+  "children": []
+ },
+ {
+  "id": 69,
+  "name": "Budgeting Methods",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   70,
+   81,
+   92,
+   101,
+   110
+  ]
+ },
+ {
+  "id": 70,
+  "name": "Spending-Plan Methods",
+  "depth": 2,
+  "parent": 69,
+  "children": [
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80
+  ]
+ },
+ {
+  "id": 71,
+  "name": "50/30/20 rule",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 72,
+  "name": "70/20/10 rule",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 73,
+  "name": "Pay-yourself-first budget",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 74,
+  "name": "Envelope budgeting",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 75,
+  "name": "Digital envelope budgeting",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 76,
+  "name": "Zero-based budgeting",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 77,
+  "name": "Kakeibo",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 78,
+  "name": "Bare-bones budgeting",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 79,
+  "name": "Priority-based budgeting",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 80,
+  "name": "Value-based budgeting",
+  "depth": 3,
+  "parent": 70,
+  "children": []
+ },
+ {
+  "id": 81,
+  "name": "Cash-Flow and Costing Methods",
+  "depth": 2,
+  "parent": 69,
+  "children": [
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91
+  ]
+ },
+ {
+  "id": 82,
+  "name": "Cash-flow budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 83,
+  "name": "Incremental budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 84,
+  "name": "Activity-based budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 85,
+  "name": "Bottom-up budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 86,
+  "name": "Top-down budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 87,
+  "name": "Line-item budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 88,
+  "name": "Performance-based budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 89,
+  "name": "Outcome-based budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 90,
+  "name": "Multi-year budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 91,
+  "name": "Capital budgeting",
+  "depth": 3,
+  "parent": 81,
+  "children": []
+ },
+ {
+  "id": 92,
+  "name": "Hybrid and Seasonal Approaches",
+  "depth": 2,
+  "parent": 69,
+  "children": [
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100
+  ]
+ },
+ {
+  "id": 93,
+  "name": "Hybrid budgeting",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 94,
+  "name": "Seasonal budget",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 95,
+  "name": "Variable income budgeting",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 96,
+  "name": "Rolling forecast",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 97,
+  "name": "Scenario budgeting",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 98,
+  "name": "Buffer budgeting",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 99,
+  "name": "Anti-budget",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 100,
+  "name": "Proportional budgeting",
+  "depth": 3,
+  "parent": 92,
+  "children": []
+ },
+ {
+  "id": 101,
+  "name": "Choosing a Method",
+  "depth": 2,
+  "parent": 69,
+  "children": [
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ {
+  "id": 102,
+  "name": "Budgeting method fit",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 103,
+  "name": "Budget complexity",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 104,
+  "name": "Time cost of budgeting",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 105,
+  "name": "Income regularity",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 106,
+  "name": "Household size",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 107,
+  "name": "Debt load",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 108,
+  "name": "Method switching",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 109,
+  "name": "Trial period",
+  "depth": 3,
+  "parent": 101,
+  "children": []
+ },
+ {
+  "id": 110,
+  "name": "Method Pitfalls",
+  "depth": 2,
+  "parent": 69,
+  "children": [
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119
+  ]
+ },
+ {
+  "id": 111,
+  "name": "Overly tight budget",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 112,
+  "name": "Unrealistic estimate",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 113,
+  "name": "Forgotten annual expense",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 114,
+  "name": "All-or-nothing budgeting",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 115,
+  "name": "Budget neglect",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 116,
+  "name": "Budget guilt",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 117,
+  "name": "Round-number guessing",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 118,
+  "name": "One-off expense neglect",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 119,
+  "name": "Too many categories",
+  "depth": 3,
+  "parent": 110,
+  "children": []
+ },
+ {
+  "id": 120,
+  "name": "Income and Expenses",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   121,
+   136,
+   145,
+   158,
+   173,
+   184,
+   196
+  ]
+ },
+ {
+  "id": 121,
+  "name": "Income Sources",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ]
+ },
+ {
+  "id": 122,
+  "name": "Salary and wages",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 123,
+  "name": "Hourly wage",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 124,
+  "name": "Overtime pay",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 125,
+  "name": "Bonus",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 126,
+  "name": "Commission",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 127,
+  "name": "Tips",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 128,
+  "name": "Freelance income",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 129,
+  "name": "Self-employment income",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 130,
+  "name": "Rental income",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 131,
+  "name": "Investment income",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 132,
+  "name": "Pension income",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 133,
+  "name": "Government benefits",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 134,
+  "name": "Side hustle income",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 135,
+  "name": "Windfall",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 136,
+  "name": "Income Timing and Variability",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144
+  ]
+ },
+ {
+  "id": 137,
+  "name": "Payday",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 138,
+  "name": "Pay period",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 139,
+  "name": "Biweekly pay",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 140,
+  "name": "Monthly pay",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 141,
+  "name": "Irregular income",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 142,
+  "name": "Income smoothing",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 143,
+  "name": "Income forecast",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 144,
+  "name": "Multiple income streams",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 145,
+  "name": "Fixed Expenses",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157
+  ]
+ },
+ {
+  "id": 146,
+  "name": "Fixed expense",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 147,
+  "name": "Rent",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 148,
+  "name": "Mortgage payment",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 149,
+  "name": "Property tax",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 150,
+  "name": "Home insurance",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 151,
+  "name": "Car payment",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 152,
+  "name": "Car insurance",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 153,
+  "name": "Health insurance premium",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 154,
+  "name": "Loan payment",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 155,
+  "name": "Subscription",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 156,
+  "name": "Internet bill",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 157,
+  "name": "Mobile phone bill",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 158,
+  "name": "Variable and Discretionary Expenses",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172
+  ]
+ },
+ {
+  "id": 159,
+  "name": "Variable expense",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 160,
+  "name": "Discretionary expense",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 161,
+  "name": "Essential expense",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 162,
+  "name": "Groceries",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 163,
+  "name": "Utilities",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 164,
+  "name": "Transportation",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 165,
+  "name": "Fuel",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 166,
+  "name": "Dining out",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 167,
+  "name": "Clothing",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 168,
+  "name": "Entertainment",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 169,
+  "name": "Travel",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 170,
+  "name": "Personal care",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 171,
+  "name": "Gifts and celebrations",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 172,
+  "name": "Healthcare costs",
+  "depth": 3,
+  "parent": 158,
+  "children": []
+ },
+ {
+  "id": 173,
+  "name": "Irregular, Annual and Hidden Costs",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183
+  ]
+ },
+ {
+  "id": 174,
+  "name": "Irregular expense",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 175,
+  "name": "Annual expense",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 176,
+  "name": "Seasonal expense",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 177,
+  "name": "Holiday spending",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 178,
+  "name": "Back-to-school costs",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 179,
+  "name": "Vehicle registration",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 180,
+  "name": "Annual insurance renewal",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 181,
+  "name": "Bank fee",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 182,
+  "name": "Overdraft fee",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 183,
+  "name": "Late payment fee",
+  "depth": 3,
+  "parent": 173,
+  "children": []
+ },
+ {
+  "id": 184,
+  "name": "Spending behaviour",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195
+  ]
+ },
+ {
+  "id": 185,
+  "name": "Impulse buying",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 186,
+  "name": "Emotional spending",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 187,
+  "name": "Mental accounting",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 188,
+  "name": "Present bias",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 189,
+  "name": "Social spending",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 190,
+  "name": "Subscription creep",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 191,
+  "name": "Convenience spending",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 192,
+  "name": "Comparison shopping",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 193,
+  "name": "Discount trap",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 194,
+  "name": "Cashless spending",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 195,
+  "name": "Shopping list",
+  "depth": 3,
+  "parent": 184,
+  "children": []
+ },
+ {
+  "id": 196,
+  "name": "Cutting Costs",
+  "depth": 2,
+  "parent": 120,
+  "children": [
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206
+  ]
+ },
+ {
+  "id": 197,
+  "name": "Spending audit",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 198,
+  "name": "Subscription audit",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 199,
+  "name": "Bill negotiation",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 200,
+  "name": "Price comparison",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 201,
+  "name": "Meal planning",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 202,
+  "name": "Couponing",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 203,
+  "name": "Buying used",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 204,
+  "name": "Bulk buying",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 205,
+  "name": "DIY substitution",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 206,
+  "name": "Energy efficiency",
+  "depth": 3,
+  "parent": 196,
+  "children": []
+ },
+ {
+  "id": 207,
+  "name": "Saving, Debt and Goals",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   208,
+   221,
+   232,
+   245,
+   265,
+   274
+  ]
+ },
+ {
+  "id": 208,
+  "name": "Savings Basics",
+  "depth": 2,
+  "parent": 207,
+  "children": [
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220
+  ]
+ },
+ {
+  "id": 209,
+  "name": "Savings",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 210,
+  "name": "Savings account",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 211,
+  "name": "High-yield savings account",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 212,
+  "name": "Interest",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 213,
+  "name": "Emergency fund",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 214,
+  "name": "Sinking fund",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 215,
+  "name": "Savings rate",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 216,
+  "name": "Automatic transfer",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 217,
+  "name": "Round-up savings",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 218,
+  "name": "Certificate of deposit (CD)",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 219,
+  "name": "Money market account",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 220,
+  "name": "Savings goal",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 221,
+  "name": "Goal Setting",
+  "depth": 2,
+  "parent": 207,
+  "children": [
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231
+  ]
+ },
+ {
+  "id": 222,
+  "name": "Short-term goal",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 223,
+  "name": "Medium-term goal",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 224,
+  "name": "Long-term goal",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 225,
+  "name": "SMART goal",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 226,
+  "name": "Goal horizon",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 227,
+  "name": "Goal prioritization",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 228,
+  "name": "Target date",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 229,
+  "name": "Goal cost estimate",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 230,
+  "name": "Goal tracking",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 231,
+  "name": "Milestone",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 232,
+  "name": "Big Savings Goals",
+  "depth": 2,
+  "parent": 207,
+  "children": [
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244
+  ]
+ },
+ {
+  "id": 233,
+  "name": "Retirement savings",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 234,
+  "name": "Pension plan",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 235,
+  "name": "401(k) plan",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 236,
+  "name": "Individual retirement account (IRA)",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 237,
+  "name": "529 plan",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 238,
+  "name": "House down payment",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 239,
+  "name": "Wedding fund",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 240,
+  "name": "Car fund",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 241,
+  "name": "Travel fund",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 242,
+  "name": "Business startup fund",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 243,
+  "name": "Holiday fund",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 244,
+  "name": "Baby fund",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 245,
+  "name": "Debt and Repayment",
+  "depth": 2,
+  "parent": 207,
+  "children": [
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   258,
+   259,
+   262,
+   263,
+   264
+  ]
+ },
+ {
+  "id": 246,
+  "name": "Debt",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 247,
+  "name": "Principal",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 248,
+  "name": "Interest rate",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 249,
+  "name": "Annual percentage rate (APR)",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 250,
+  "name": "Minimum payment",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 251,
+  "name": "Credit card debt",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 252,
+  "name": "Student loan",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 253,
+  "name": "Auto loan",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 254,
+  "name": "Personal loan",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 255,
+  "name": "Mortgage",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 256,
+  "name": "Debt-to-income ratio (DTI)",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 257,
+  "name": "Credit utilization ratio",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 258,
+  "name": "Credit score",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 259,
+  "name": "Debt repayment strategies",
+  "depth": 3,
+  "parent": 245,
+  "children": [
+   260,
+   261
+  ]
+ },
+ {
+  "id": 260,
+  "name": "Debt snowball",
+  "depth": 4,
+  "parent": 259,
+  "children": []
+ },
+ {
+  "id": 261,
+  "name": "Debt avalanche",
+  "depth": 4,
+  "parent": 259,
+  "children": []
+ },
+ {
+  "id": 262,
+  "name": "Debt consolidation",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 263,
+  "name": "Balance transfer",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 264,
+  "name": "Bankruptcy",
+  "depth": 3,
+  "parent": 245,
+  "children": []
+ },
+ {
+  "id": 265,
+  "name": "Protecting Savings",
+  "depth": 2,
+  "parent": 207,
+  "children": [
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   272,
+   273
+  ]
+ },
+ {
+  "id": 266,
+  "name": "Deposit insurance",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 267,
+  "name": "Liquidity",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 268,
+  "name": "Risk tolerance",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 269,
+  "name": "Diversification",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 270,
+  "name": "Inflation risk",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 271,
+  "name": "Early withdrawal penalty",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 272,
+  "name": "Emergency fund target",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 273,
+  "name": "Savings buffer",
+  "depth": 3,
+  "parent": 265,
+  "children": []
+ },
+ {
+  "id": 274,
+  "name": "Saving Strategies",
+  "depth": 2,
+  "parent": 207,
+  "children": [
+   275,
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282
+  ]
+ },
+ {
+  "id": 275,
+  "name": "Save the surplus",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 276,
+  "name": "Save the raise",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 277,
+  "name": "No-spend challenge",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 278,
+  "name": "Savings challenge",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 279,
+  "name": "Windfall allocation",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 280,
+  "name": "Employer match",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 281,
+  "name": "Tax-advantaged account",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 282,
+  "name": "Automatic savings escalation",
+  "depth": 3,
+  "parent": 274,
+  "children": []
+ },
+ {
+  "id": 283,
+  "name": "Tools, Tracking and Review",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   284,
+   294,
+   307,
+   318,
+   331,
+   342
+  ]
+ },
+ {
+  "id": 284,
+  "name": "Tracking Methods",
+  "depth": 2,
+  "parent": 283,
+  "children": [
+   285,
+   286,
+   287,
+   288,
+   289,
+   290,
+   291,
+   292,
+   293
+  ]
+ },
+ {
+  "id": 285,
+  "name": "Expense tracking",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 286,
+  "name": "Receipt tracking",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 287,
+  "name": "Bank statement review",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 288,
+  "name": "Cash tracking",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 289,
+  "name": "Manual tracking",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 290,
+  "name": "Automated tracking",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 291,
+  "name": "Spreadsheet budget",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 292,
+  "name": "Budget template",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 293,
+  "name": "Paper-and-pencil budget",
+  "depth": 3,
+  "parent": 284,
+  "children": []
+ },
+ {
+  "id": 294,
+  "name": "Budgeting Tools",
+  "depth": 2,
+  "parent": 283,
+  "children": [
+   295,
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   306
+  ]
+ },
+ {
+  "id": 295,
+  "name": "Budgeting app",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 296,
+  "name": "Bank budgeting tool",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 297,
+  "name": "Personal finance software",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 298,
+  "name": "Expense tracker app",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 299,
+  "name": "Receipt scanner",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 300,
+  "name": "Bank feed",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 301,
+  "name": "Categorization rule",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 302,
+  "name": "Shared budget app",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 303,
+  "name": "Financial dashboard",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 304,
+  "name": "Net worth tracker",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 305,
+  "name": "Subscription tracker",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 306,
+  "name": "Cash-flow forecast tool",
+  "depth": 3,
+  "parent": 294,
+  "children": []
+ },
+ {
+  "id": 307,
+  "name": "Accounts and Reconciliation",
+  "depth": 2,
+  "parent": 283,
+  "children": [
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317
+  ]
+ },
+ {
+  "id": 308,
+  "name": "Bank account",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 309,
+  "name": "Checking account",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 310,
+  "name": "Joint account",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 311,
+  "name": "Credit card account",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 312,
+  "name": "Pending transaction",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 313,
+  "name": "Cleared transaction",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 314,
+  "name": "Reconciliation",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 315,
+  "name": "Statement balance",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 316,
+  "name": "Available balance",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 317,
+  "name": "Account transfer",
+  "depth": 3,
+  "parent": 307,
+  "children": []
+ },
+ {
+  "id": 318,
+  "name": "Budget Metrics",
+  "depth": 2,
+  "parent": 283,
+  "children": [
+   319,
+   320,
+   321,
+   322,
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330
+  ]
+ },
+ {
+  "id": 319,
+  "name": "Budget variance",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 320,
+  "name": "Variance percentage",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 321,
+  "name": "Spend-to-income ratio",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 322,
+  "name": "Housing cost ratio",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 323,
+  "name": "Discretionary spending ratio",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 324,
+  "name": "Net cash flow",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 325,
+  "name": "Average monthly spend",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 326,
+  "name": "Category trend",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 327,
+  "name": "Budget utilization",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 328,
+  "name": "Projected month-end balance",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 329,
+  "name": "Spend pace",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 330,
+  "name": "Fixed-cost ratio",
+  "depth": 3,
+  "parent": 318,
+  "children": []
+ },
+ {
+  "id": 331,
+  "name": "Review Habits",
+  "depth": 2,
+  "parent": 283,
+  "children": [
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341
+  ]
+ },
+ {
+  "id": 332,
+  "name": "Weekly money check-in",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 333,
+  "name": "Monthly budget review",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 334,
+  "name": "Quarterly review",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 335,
+  "name": "Annual budget review",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 336,
+  "name": "Budget meeting",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 337,
+  "name": "Budget adjustment",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 338,
+  "name": "Category review",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 339,
+  "name": "Spending reflection",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 340,
+  "name": "Goal check-in",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 341,
+  "name": "Budget journal",
+  "depth": 3,
+  "parent": 331,
+  "children": []
+ },
+ {
+  "id": 342,
+  "name": "Security and Sharing",
+  "depth": 2,
+  "parent": 283,
+  "children": [
+   343,
+   344,
+   345,
+   346,
+   347,
+   348,
+   349,
+   350
+  ]
+ },
+ {
+  "id": 343,
+  "name": "Budget sharing",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 344,
+  "name": "Read-only access",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 345,
+  "name": "Two-step verification",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 346,
+  "name": "Password manager",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 347,
+  "name": "Data privacy",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 348,
+  "name": "Phishing",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 349,
+  "name": "Budget backup",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 350,
+  "name": "App permissions",
+  "depth": 3,
+  "parent": 342,
+  "children": []
+ },
+ {
+  "id": 351,
+  "name": "Budgets for Life, Business and Public Money",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   352,
+   362,
+   373,
+   387,
+   398,
+   411
+  ]
+ },
+ {
+  "id": 352,
+  "name": "Household Budgets",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   353,
+   354,
+   355,
+   356,
+   357,
+   358,
+   359,
+   360,
+   361
+  ]
+ },
+ {
+  "id": 353,
+  "name": "Single-person budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 354,
+  "name": "Shared household budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 355,
+  "name": "Family budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 356,
+  "name": "Student budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 357,
+  "name": "Retiree budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 358,
+  "name": "Freelancer budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 359,
+  "name": "Gig worker budget",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 360,
+  "name": "Allowance",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 361,
+  "name": "Split-expense ratio",
+  "depth": 3,
+  "parent": 352,
+  "children": []
+ },
+ {
+  "id": 362,
+  "name": "Life Events and Money Changes",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   363,
+   364,
+   365,
+   366,
+   367,
+   368,
+   369,
+   370,
+   371,
+   372
+  ]
+ },
+ {
+  "id": 363,
+  "name": "Moving budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 364,
+  "name": "Wedding budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 365,
+  "name": "New baby budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 366,
+  "name": "Job loss budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 367,
+  "name": "Pay raise plan",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 368,
+  "name": "Career change budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 369,
+  "name": "Home renovation budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 370,
+  "name": "Medical expense plan",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 371,
+  "name": "Caregiving budget",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 372,
+  "name": "Retirement transition",
+  "depth": 3,
+  "parent": 362,
+  "children": []
+ },
+ {
+  "id": 373,
+  "name": "Business Budgets",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   374,
+   375,
+   376,
+   377,
+   378,
+   379,
+   380,
+   381,
+   382,
+   383,
+   384,
+   385,
+   386
+  ]
+ },
+ {
+  "id": 374,
+  "name": "Operating budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 375,
+  "name": "Capital budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 376,
+  "name": "Cash budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 377,
+  "name": "Master budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 378,
+  "name": "Sales budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 379,
+  "name": "Production budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 380,
+  "name": "Marketing budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 381,
+  "name": "Payroll budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 382,
+  "name": "Break-even analysis",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 383,
+  "name": "Startup budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 384,
+  "name": "Project budget",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 385,
+  "name": "Capital expenditure (CapEx)",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 386,
+  "name": "Budget-to-actual report",
+  "depth": 3,
+  "parent": 373,
+  "children": []
+ },
+ {
+  "id": 387,
+  "name": "Budget Variances",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   388,
+   389,
+   390,
+   391,
+   392,
+   393,
+   394,
+   395,
+   396,
+   397
+  ]
+ },
+ {
+  "id": 388,
+  "name": "Favourable variance",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 389,
+  "name": "Unfavourable variance",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 390,
+  "name": "Volume variance",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 391,
+  "name": "Price variance",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 392,
+  "name": "Expense variance",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 393,
+  "name": "Variance analysis",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 394,
+  "name": "Reforecast",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 395,
+  "name": "Forecast accuracy",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 396,
+  "name": "Budget overrun",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 397,
+  "name": "Contingency reserve",
+  "depth": 3,
+  "parent": 387,
+  "children": []
+ },
+ {
+  "id": 398,
+  "name": "Public and Nonprofit Budgets",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   399,
+   400,
+   401,
+   402,
+   403,
+   404,
+   405,
+   406,
+   407,
+   408,
+   409,
+   410
+  ]
+ },
+ {
+  "id": 399,
+  "name": "Government budget",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 400,
+  "name": "Municipal budget",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 401,
+  "name": "Balanced-budget rule",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 402,
+  "name": "Deficit spending",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 403,
+  "name": "Public debt",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 404,
+  "name": "Tax revenue",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 405,
+  "name": "Grant budget",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 406,
+  "name": "Programme budget",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 407,
+  "name": "Capital improvement plan",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 408,
+  "name": "Participatory budgeting",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 409,
+  "name": "Reserve fund",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 410,
+  "name": "Appropriation",
+  "depth": 3,
+  "parent": 398,
+  "children": []
+ },
+ {
+  "id": 411,
+  "name": "Planning and Controls",
+  "depth": 2,
+  "parent": 351,
+  "children": [
+   412,
+   413,
+   414,
+   415,
+   416,
+   417,
+   418,
+   419
+  ]
+ },
+ {
+  "id": 412,
+  "name": "Budget calendar",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 413,
+  "name": "Budget owner",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 414,
+  "name": "Budget approval",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 415,
+  "name": "Purchase approval",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 416,
+  "name": "Spending control",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 417,
+  "name": "Budget monitoring",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 418,
+  "name": "Audit trail",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ },
+ {
+  "id": 419,
+  "name": "Budget transparency",
+  "depth": 3,
+  "parent": 411,
+  "children": []
+ }
+]

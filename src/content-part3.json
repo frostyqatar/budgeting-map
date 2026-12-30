@@ -1,0 +1,350 @@
+{
+  "120": {
+    "d": "The part of a budget that tracks all money coming in and going out, so a household can see what remains.",
+    "e": "Priya in Toronto lists her 4,200 Canadian dollars salary, 1,450 rent, food and fuel each month to see what remains."
+  },
+  "121": {
+    "d": "The different places a household gets money from, such as wages, benefits, rent or investments, which together fund the whole budget.",
+    "e": "Kwame in Accra counts his 2,800 cedi shop wages, a rented room and a small pension as his three income sources."
+  },
+  "122": {
+    "d": "Pay an employer gives an employee for work, usually a fixed yearly salary or an hourly wage paid on a regular schedule.",
+    "e": "Amina in Cairo earns a yearly salary of 180,000 pounds at a publishing house, paid in equal monthly instalments."
+  },
+  "123": {
+    "d": "A rate of pay for each hour worked, so total earnings rise or fall with the number of hours someone clocks.",
+    "e": "Devon earns 19 dollars an hour at a Denver warehouse; a 42-hour week pays him 798 dollars before deductions."
+  },
+  "124": {
+    "d": "Extra pay for hours worked beyond the normal schedule, usually at a higher rate than standard pay.",
+    "e": "Nurse Aisha in Manchester earns 1.5 times her normal rate for the 8 overtime hours she worked above 37."
+  },
+  "125": {
+    "d": "A one-off extra payment from an employer, often tied to performance or company results, that should not be treated as regular income.",
+    "e": "Jun's employer in Seoul paid a 2,000,000 won year-end bonus, and he used it to pay down his car loan."
+  },
+  "126": {
+    "d": "Variable pay an employee earns as a percentage of sales made, so earnings can swing widely from month to month.",
+    "e": "Yusuf sells cars in Amman and earns 2 percent commission, so a 15,000 dinar sale adds 300 dinars to his pay."
+  },
+  "127": {
+    "d": "Extra money customers voluntarily give service workers on top of the bill, which is variable, often cash, and sometimes shared with a team.",
+    "e": "Miguel, a waiter in Lisbon, receives about 40 euros in tips on a busy Saturday, roughly a tenth of his shift pay."
+  },
+  "128": {
+    "d": "Earnings from projects done for clients without a long-term employer contract, often paid per job with inconsistent timing.",
+    "e": "Nadia designs logos in Rabat and billed three clients 6,000 dirhams in March, but only 1,200 in April."
+  },
+  "129": {
+    "d": "Money earned by running one's own business or trade, where revenues come from customers and business costs must be covered first.",
+    "e": "Luca runs a bakery in Bologna, and after paying flour, rent and staff, keeps about 2,100 euros a month."
+  },
+  "130": {
+    "d": "Money received regularly from letting out property such as a flat, house or room, before subtracting maintenance, taxes and vacancy gaps.",
+    "e": "Mei in Singapore rents out a spare flat for 2,600 dollars a month, minus about 300 dollars in upkeep and repairs."
+  },
+  "131": {
+    "d": "Money earned from owning assets like shares, bonds or savings accounts, through interest payments, dividends, or profit when sold.",
+    "e": "Hector in Madrid receives 180 euros in dividends each quarter from shares he bought for 5,000 euros."
+  },
+  "132": {
+    "d": "Regular payments received after retirement from a pension scheme, an employer, or personal retirement savings, replacing some of the wages lost on retiring.",
+    "e": "After 32 years as a teacher, Rosalind in Leeds receives a monthly pension of 1,450 pounds alongside her state pension."
+  },
+  "133": {
+    "d": "Payments or support provided by the state to help with living costs, such as child allowances, unemployment support or housing help, usually based on eligibility rules.",
+    "e": "With two children and a low wage, Aarti in Mumbai receives 2,500 rupees a month in state child support."
+  },
+  "134": {
+    "d": "Extra money earned outside a main job from a small project or hobby, such as driving, tutoring or selling crafts, often irregular and part-time.",
+    "e": "On weekends, Ben in Nairobi earns about 4,000 shillings tutoring maths, which covers his transport for the month."
+  },
+  "135": {
+    "d": "An unexpected, one-time sum of money such as an inheritance, lottery win or legal settlement, not part of regular income and easy to spend too fast.",
+    "e": "Marta in Warsaw received an unexpected 9,000 zloty inheritance from her aunt and split it between debt and savings."
+  },
+  "136": {
+    "d": "How the dates, frequency and predictability of income shape a budget, including whether bills can be matched to when money actually arrives.",
+    "e": "Tobias in Berlin gets paid on the 30th, while his rent leaves on the 1st, forcing him to keep a 700 euro buffer."
+  },
+  "137": {
+    "d": "The day a worker actually receives earned money in their account or in hand, which sets when bills can be paid.",
+    "e": "Chidi's payday is the last Friday of each month, so he schedules his 45,000 naira electricity bill for the following Monday."
+  },
+  "138": {
+    "d": "The length of time that one wage payment covers, commonly a week, two weeks or a month, which determines how many paychecks come per year.",
+    "e": "Zoe's pay period at a Melbourne cafe is a 7-day window from Monday to Sunday, so Sunday overtime lands in the next paycheck."
+  },
+  "139": {
+    "d": "Being paid every two weeks, which gives 26 paychecks a year, slightly more than two monthly payments, and shifts paydays across the calendar.",
+    "e": "Rosa is paid biweekly, so she gets 26 paychecks at 1,650 dollars instead of 24 monthly ones, with two bonus-paycheck months."
+  },
+  "140": {
+    "d": "Being paid once a month on a set date, which is simple to budget because income and monthly bills line up neatly.",
+    "e": "Every 28th, Kenji in Osaka receives his 310,000 yen salary and pays rent of 85,000 yen the same afternoon."
+  },
+  "141": {
+    "d": "Money whose amount or arrival date changes unpredictably, as with freelance work or seasonal jobs, making fixed budgeting harder.",
+    "e": "Mikkel, a fishing guide in Nuuk, earns most of his income between May and September, bringing in 22,000 kroner in July and almost nothing in January."
+  },
+  "142": {
+    "d": "Deliberately turning uneven income into steady household spending by saving in good months and drawing from reserves in lean ones.",
+    "e": "Freelance translator Ines in Porto averages her 1,800 to 4,200 euro months and pays herself a steady 2,600 euros monthly."
+  },
+  "143": {
+    "d": "An estimate of money expected to arrive over a coming period, based on known pay dates, contracts, and typical past earnings.",
+    "e": "Before December, Samir's household in Tunis forecast 6,500 dinars from wages and 1,500 from a rental flat."
+  },
+  "144": {
+    "d": "Having more than one source of money at the same time, which reduces the risk that losing one leaves a budget short.",
+    "e": "Grace in Lagos combines a bank job with tailoring and rented land, spreading the risk across three sources that bring about 480,000 naira monthly."
+  },
+  "145": {
+    "d": "Costs that stay largely the same from month to month, allowing households to plan for them in advance and lock them into a baseline budget.",
+    "e": "For the Hendersons in Calgary, fixed expenses of 2,900 dollars cover rent, car finance and insurance before any food is bought."
+  },
+  "146": {
+    "d": "A regular cost that stays the same amount every billing cycle regardless of how much it is used, like rent or a loan instalment.",
+    "e": "Dalia in Doha pays 5,200 riyals in rent and 280 riyals for internet on the same date each month, so she budgets those two lines first."
+  },
+  "147": {
+    "d": "A regular payment made to a landlord for the right to live in or use a property, usually due on a fixed date each month.",
+    "e": "The Okafor family in Abuja pays 180,000 naira rent every month for their two-bedroom flat near the market."
+  },
+  "148": {
+    "d": "A recurring payment to a lender that repays a loan used to buy a home or land, usually combining interest with part of the original amount.",
+    "e": "The Patels in Leicester send 890 pounds to their lender each month, slowly reducing the 140,000 pounds they borrowed."
+  },
+  "149": {
+    "d": "A tax charged by a local government on the value of land or buildings someone owns, often billed once or twice a year.",
+    "e": "In Ohio, Denise sets aside 130 dollars a month from January so her 1,560 dollar annual property tax bill is covered."
+  },
+  "150": {
+    "d": "A recurring payment for a policy that pays out if a home is damaged by fire, theft or storms, often bundled into a monthly instalment.",
+    "e": "After a burst pipe flooded his basement, Paulo in Bogota claimed 4,000,000 pesos against his home insurance policy."
+  },
+  "151": {
+    "d": "A fixed monthly sum paid to a lender or dealer to finance a car purchase, usually covering interest plus part of the borrowed price.",
+    "e": "Kwabena in Accra pays 1,900 cedis a month on a five-year car loan for his delivery van."
+  },
+  "152": {
+    "d": "A recurring premium for a policy that covers costs or liability if a vehicle is damaged, stolen or causes harm in an accident.",
+    "e": "Natalia in Budapest pays 22,000 forints a month in car insurance, which renews each March with a new price."
+  },
+  "153": {
+    "d": "The regular amount paid for a health plan that shares medical costs in exchange for access to care, distinct from out-of-pocket bills.",
+    "e": "Through her employer, Sana in Karachi pays a monthly health insurance premium of 3,500 rupees that covers hospital stays."
+  },
+  "154": {
+    "d": "A recurring payment that reduces a borrowed sum, typically including both interest and repayment of the original amount over a set term.",
+    "e": "Rafael in Manila pays 4,300 pesos a month on a 60,000 peso personal loan, finishing the term in 18 months."
+  },
+  "155": {
+    "d": "A recurring charge that gives continued access to a service or product, such as streaming, software or a gym membership, usually billed automatically.",
+    "e": "Theo in Cape Town pays 199 rands a month for streaming and 350 rands a month for a software subscription he barely uses."
+  },
+  "156": {
+    "d": "A regular payment for home internet access, often a fixed monthly price that may rise once a promotional period ends.",
+    "e": "After a 12-month deal ended, Fatima's internet bill in Sharjah jumped from 199 to 299 dirhams a month."
+  },
+  "157": {
+    "d": "A recurring charge for mobile network service, which may be a fixed plan or a usage-based bill depending on data and calls.",
+    "e": "Owen in Dublin pays 20 euros a month for unlimited calls, while his sister pays 38 euros after exceeding her data allowance."
+  },
+  "158": {
+    "d": "Spending that changes from month to month and can be adjusted, covering everyday flexible costs like food, transport and leisure, where most budgeting control lies.",
+    "e": "In March, the Garcias in Monterrey spent 7,800 pesos on food, fuel and outings, up from 5,200 in February."
+  },
+  "159": {
+    "d": "A cost that changes in amount from month to month depending on use, prices, or choices, such as groceries, fuel or electricity.",
+    "e": "Sam's electricity bill in Phoenix rose from 110 dollars in April to 215 dollars in July when the air conditioning ran daily."
+  },
+  "160": {
+    "d": "A non-essential purchase someone chooses to make, like dining out, hobbies or holidays, which can be cut without threatening basic living needs.",
+    "e": "Sofia in Lisbon spends 90 euros a month on cinema and takeaway, a discretionary expense she pauses whenever savings drop."
+  },
+  "161": {
+    "d": "A cost required for basic health, housing, work or safety, like food, shelter, medicine or transport to work, that cannot easily be delayed.",
+    "e": "When Layla lost her job in Cairo, she kept essential expenses like her 3,500 pound rent and medicine while cutting holidays."
+  },
+  "162": {
+    "d": "The food and household supplies bought regularly from shops for cooking and home use, which is variable and one of the largest flexible costs.",
+    "e": "The Mensahs in Accra spend about 2,100 cedis on groceries each month, and eating more beans cut the bill by 300."
+  },
+  "163": {
+    "d": "Regular household service costs such as electricity, gas, water and heating, usually variable or semi-fixed and driven by usage and season.",
+    "e": "Winters push the Bergs' utilities in Oslo from 1,200 kroner a month to nearly 2,900 in January."
+  },
+  "164": {
+    "d": "The money spent getting people and goods from place to place, through public transit, fuel, taxis, or vehicle upkeep, to reach work, school and services.",
+    "e": "Ana in Lima spends 160 soles a month on buses and taxis to commute, about 12 percent of her take-home pay."
+  },
+  "165": {
+    "d": "Money spent on petrol, diesel or other energy to power a vehicle, a variable expense that moves with driving habits and pump prices.",
+    "e": "Driving to two extra clients on Tuesdays added 45 Canadian dollars a week to Marc's fuel costs in Ottawa."
+  },
+  "166": {
+    "d": "Money spent eating at restaurants, cafes or takeaway outlets instead of cooking at home, typically a flexible and discretionary expense.",
+    "e": "Dineo in Johannesburg cut dining out from 2,400 to 900 rand a month by packing lunch on most workdays."
+  },
+  "167": {
+    "d": "Spending on garments, shoes and accessories, which can be essential or discretionary depending on need, and often varies seasonally or with children's growth.",
+    "e": "When his twins outgrew their shoes in September, Kofi in Kumasi spent 640 cedis on clothing in one week."
+  },
+  "168": {
+    "d": "Money spent on leisure activities and media such as films, concerts, games, or streaming, which is usually discretionary and easy to trim when needed.",
+    "e": "During a tight quarter, Rafiq in Karachi trimmed his entertainment spending from 6,000 to 2,500 rupees a month."
+  },
+  "169": {
+    "d": "Spending on trips away from home for holidays or visiting family, including transport, lodging and food, usually seasonal and discretionary.",
+    "e": "The Nakamura family in Tokyo budget 240,000 yen for a summer trip to Hokkaido, saving 20,000 yen each month."
+  },
+  "170": {
+    "d": "Money spent on hygiene, grooming and appearance, such as haircuts, toiletries and cosmetics, part essential and part discretionary.",
+    "e": "Laila in Amman spends 38 dinars a month at her hairdresser and 15 on toiletries, trimming the first when saving."
+  },
+  "171": {
+    "d": "Money set aside for presents, parties and religious or family celebrations, which are partly social obligations and often predictable from the calendar.",
+    "e": "Thanasis in Athens spends 420 euros on Christmas gifts and name-day parties each December, so he saves 35 euros monthly."
+  },
+  "172": {
+    "d": "Out-of-pocket spending on doctor visits, medicine, dental care and tests not fully covered by insurance, which can be small or suddenly large.",
+    "e": "After an unexpected dental crown, Ingrid in Stockholm paid 3,200 kronor in healthcare costs beyond what her plan covered."
+  },
+  "173": {
+    "d": "Costs that arrive less often than monthly or appear without warning, easy to forget in a budget and best covered by setting money aside in advance.",
+    "e": "Marek in Prague sets aside 500 koruna monthly so the 6,000 koruna car insurance bill every December causes no panic."
+  },
+  "174": {
+    "d": "A cost that happens occasionally and without a fixed monthly rhythm, such as repairs or car service, so it must be budgeted by saving ahead.",
+    "e": "A cracked phone screen cost Amara in Lagos 34,000 naira in one afternoon and threw off her monthly plan."
+  },
+  "175": {
+    "d": "A cost charged once a year rather than monthly, like many insurance policies or vehicle taxes, which divides neatly into monthly savings.",
+    "e": "Tomasz in Krakow's 420 zloty annual television licence looks small monthly at just 35 zlotys if saved in advance."
+  },
+  "176": {
+    "d": "A cost that rises or recurs at particular times of the year, tied to weather, holidays or school terms, rather than being spread evenly.",
+    "e": "In December, heating and gifts push the Novak household in Ljubljana 300 euros higher than in May."
+  },
+  "177": {
+    "d": "Extra money spent around public or religious holidays on gifts, food, travel and events, often higher than expected and easy to underestimate.",
+    "e": "Chinelo in Enugu budgets 180,000 naira for Christmas gifts, food and travel, up from 90,000 on an ordinary month."
+  },
+  "178": {
+    "d": "Spending tied to a new school year, like uniforms, books, stationery and fees, often landing all at once in late summer or early autumn.",
+    "e": "Before term started in September, Meera in Pune spent 14,500 rupees on uniforms and books for her two children."
+  },
+  "179": {
+    "d": "An official annual or periodic fee to keep a vehicle legally allowed on the road, separate from insurance or fuel.",
+    "e": "Every March, Duncan in Auckland pays 130 New Zealand dollars to renew his car's registration."
+  },
+  "180": {
+    "d": "The yearly review when an insurance policy ends and must be renewed, often bringing a new price and a chance to shop for a better deal.",
+    "e": "At renewal in June, Selin's Istanbul home insurance quote jumped from 2,400 to 3,900 lira, so she compared three insurers."
+  },
+  "181": {
+    "d": "A charge by a bank for services like account maintenance, ATM use, transfers or paper statements, usually small but recurring and easy to miss.",
+    "e": "Leo in Buenos Aires pays 3,500 pesos a month in maintenance and transfer fees on the account he uses for work."
+  },
+  "182": {
+    "d": "A penalty charged when money is taken from an account that lacks enough funds, leaving the balance below zero, until it is repaid.",
+    "e": "An automatic gym charge of 45 dollars overdrew Daniel's account in Denver and triggered a 35 dollar overdraft fee."
+  },
+  "183": {
+    "d": "A charge added when a bill or loan instalment is paid after its due date, usually a fixed amount or percentage of the missed payment.",
+    "e": "Paying her 480 real electricity bill two days late cost Beatriz in Recife a 24 real late payment fee."
+  },
+  "184": {
+    "d": "The habits, emotions and mental shortcuts that shape how people spend, including impulses, social pressure and small automatic charges, which determine whether a plan holds.",
+    "e": "Months after a 12 percent pay rise, Leah in Nairobi still spent up to her full paycheck, because her spending behaviour expanded with income."
+  },
+  "185": {
+    "d": "A sudden, unplanned purchase made on the spot without thinking through the cost or need, often triggered by displays, ads or cravings.",
+    "e": "Leaving the supermarket with an unplanned 70 dollar air fryer, Maya in Toronto admitted it was an impulse buy she regretted by evening."
+  },
+  "186": {
+    "d": "Buying things to manage feelings like stress, sadness or boredom, rather than to meet a real need, which can quietly drain a budget.",
+    "e": "After a hard week at work, Tariq in Dubai spent 650 dirhams on shoes he didn't need to cheer himself up."
+  },
+  "187": {
+    "d": "The habit of treating money differently depending on where it came from or what it is labelled for, which can lead to inconsistent spending choices.",
+    "e": "Omar in Cairo happily splurged his 5,000 pound bonus while guarding his salary, showing how mental accounting treats money unequally."
+  },
+  "188": {
+    "d": "A tendency to value immediate rewards or relief more than larger future benefits, which leads people to spend now and save too little.",
+    "e": "Despite wanting to build a 10,000 rand emergency fund, Sipho in Durban bought a new phone on credit instead."
+  },
+  "189": {
+    "d": "Money spent to fit in with, celebrate with, or keep up with friends, family or colleagues, often driven by pressure and easy to underestimate.",
+    "e": "Weddings, dinners and birthday gifts cost Thabo in Pretoria about 3,000 rand a month, far more than he planned."
+  },
+  "190": {
+    "d": "The gradual build-up of small recurring charges as new services are added and rarely cancelled, slowly pushing total spending higher than intended.",
+    "e": "Over 14 months, Lena in Berlin signed up for six streaming apps and now pays 78 euros monthly without watching most."
+  },
+  "191": {
+    "d": "Paying extra for speed or ease, like delivery fees, ready meals or taxis, rather than doing something more cheaply oneself.",
+    "e": "Ordering lunch delivery five days a week costs Ananya in Bengaluru about 3,500 rupees a month in fees and markups."
+  },
+  "192": {
+    "d": "Checking prices, features or reviews from several sellers before buying, so a better value option can be chosen rather than the first seen.",
+    "e": "Before buying a 620 euro laptop, Karim in Lyon compared four shops and found the same model for 80 euros less."
+  },
+  "193": {
+    "d": "The mistake of spending more than planned because a sale or coupon feels like a bargain, even when the item was not really needed.",
+    "e": "A buy-one-get-one offer led Femi in Ibadan to spend 12,000 naira on shoes he had never planned to buy."
+  },
+  "194": {
+    "d": "Paying by card, phone or transfer rather than physical cash, which can feel less painful and therefore make people spend more.",
+    "e": "Since switching to tap-to-pay, Emma in Copenhagen spends about 400 kroner more each week than when she carried cash."
+  },
+  "195": {
+    "d": "A written plan of items needed before going to a shop, which helps focus purchases and resist tempting extras.",
+    "e": "With a list for her weekly shop, Aya in Osaka spent 5,800 yen instead of her usual 8,200 yen."
+  },
+  "196": {
+    "d": "Practical steps to reduce what a household spends without losing what matters, by trimming waste, renegotiating bills and choosing cheaper alternatives.",
+    "e": "By renegotiating internet and planning meals, Julia in Madrid trimmed 130 euros from her monthly household costs."
+  },
+  "197": {
+    "d": "A careful review of past bank and card statements to see exactly where money went and spot waste or forgotten charges.",
+    "e": "Reviewing three months of statements, Ahmed in Karachi found 9,000 rupees a month going to forgotten apps and takeaway coffee."
+  },
+  "198": {
+    "d": "A review that lists every recurring service and its cost, then asks which are still used and worth keeping.",
+    "e": "Sylvie in Brussels listed nine subscriptions and cancelled four, saving 34 euros a month while keeping the ones she used."
+  },
+  "199": {
+    "d": "Talking to a service provider to ask for a lower price, a better plan or a waiver, often by citing competitor offers or loyalty.",
+    "e": "Claire in Manchester called her mobile provider, mentioned a rival's 18 pound plan, and cut her bill from 26 pounds."
+  },
+  "200": {
+    "d": "Checking the same product or service across different sellers or plans to identify the cheapest or best value option before committing.",
+    "e": "Before renewing car insurance, Yara in Beirut compared four offers and chose one 180 dollars cheaper than her renewal quote."
+  },
+  "201": {
+    "d": "Deciding in advance which meals will be cooked each week and buying the needed ingredients, which reduces waste and takeaway spending.",
+    "e": "Planning seven dinners on Sunday helped Bianca in Bucharest cut her food bill from 900 to 650 lei a month."
+  },
+  "202": {
+    "d": "Collecting and using discount codes, vouchers or store coupons to lower the price of purchases, either on paper or through apps.",
+    "e": "Using a 15 percent store coupon and a 10 dollar rebate app, Hannah in Melbourne cut her 120 dollar shop to 92 dollars."
+  },
+  "203": {
+    "d": "Purchasing second-hand goods like cars, furniture or clothes instead of new, usually at a lower price and with similar usefulness when chosen carefully.",
+    "e": "Ravi in Chennai bought a used bicycle for 4,500 rupees instead of 12,000 new, saving enough for six months of repairs."
+  },
+  "204": {
+    "d": "Purchasing larger quantities or bigger packs at once to get a lower price per unit, which saves money only if the goods are used before spoiling.",
+    "e": "Buying a 10 kilogram bag of rice let the Ibrahims in Alexandria pay 22 pounds a kilo instead of 28."
+  },
+  "205": {
+    "d": "Doing a task or making a product yourself instead of paying someone else, trading time and effort for a lower bill.",
+    "e": "Instead of paying a 60 dollar salon fee, Kavya in Auckland learned to cut her own hair with a 15 dollar trimmer."
+  },
+  "206": {
+    "d": "Reducing how much power or fuel a home uses through better habits or equipment, which lowers ongoing utility bills over time.",
+    "e": "Switching to LED bulbs and sealing drafts cut the Vega family's electricity bill in Santiago by 18,000 pesos a month."
+  }
+}
